@@ -1,7 +1,7 @@
 // lib-citations.mjs -- citations, reference lists and the rules of a style.
 //
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 KDBN. All rights reserved.
+// Copyright (c) 2026 MASH. All rights reserved.
 // Part of the Plagiarism-minimiser-KDBN project. See LICENSE in the repository root.
 //
 // WHY THIS FILE EXISTS

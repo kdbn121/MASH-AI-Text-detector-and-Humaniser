@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 KDBN. All rights reserved.
+// Copyright (c) 2026 MASH. All rights reserved.
 //
 // Part of the plagiarism-minimiser-KDBN project. See LICENSE in the repository root.
 // lib-zip.mjs — minimal ZIP reader/writer for .docx packages.

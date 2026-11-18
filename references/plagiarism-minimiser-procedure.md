@@ -512,4 +512,4 @@ Script reference:
 
 ---
 
-*Copyright (c) 2026 KDBN. All rights reserved. Licensed under the MIT Licence.*
+*Copyright (c) 2026 MASH. All rights reserved. Licensed under the MIT Licence.*

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 KDBN. All rights reserved.
+// Copyright (c) 2026 MASH. All rights reserved.
 //
 // Part of the plagiarism-minimiser-KDBN project. See LICENSE in the repository root.
 // format-docx.mjs — apply the six document formatting rules to a Word file.
