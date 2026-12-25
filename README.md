@@ -1,6 +1,14 @@
-<p align="center">
-  <img src="docs/images/mash-card.png" alt="MASH AI Text detector and Humaniser: one skill that detects AI writing patterns, humanises the prose and proves the similarity is down" width="900">
-</p>
+<div align="center">
+
+![A highlighter marks a foggy phrase, strikes it out and a plain fact takes its place](media/hero.webp)
+
+# MASH AI Text detector and Humaniser
+
+**A skill for AI agents that finds the machine habits in your draft, so you can say it in your own words.**
+
+[Watch the film](#watch-it-work) | [Install](#install) | [Quick start](#quick-start) | [Honest limits](#honest-limits)
+
+</div>
 
 <p align="center">
   <a href="https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/actions/workflows/ci.yml/badge.svg"></a>
@@ -12,11 +20,54 @@
   <img alt="Skill for AI agents" src="https://img.shields.io/badge/skill-AI%20agent-6ee7b7?style=flat-square">
 </p>
 
-# MASH AI Text detector and Humaniser
+## Watch it work
 
-**One skill for the whole academic writing audit chain: detect the AI writing patterns live, humanise the prose, measure and reduce the similarity, then prove it with numbers.**
+https://github.com/user-attachments/assets/5cf4592f-7cf8-407f-a062-d6bd1d9d9bb7
 
-This repository merges three components that used to live apart into a single agent skill:
+Under a minute, no sound. [Download it in full size](https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/raw/main/media/film.mp4).
+
+## 1. Find the habits
+
+![The Check button marks three phrases and names each pattern](media/check.webp)
+
+The words it looks for come from the Wikipedia page [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
+read fresh when you run it, plus the rule sets in this repository.
+
+## 2. Say it in your own words
+
+![Two foggy paragraphs are typed again as plain sentences and the next check finds nothing](media/rewrite.webp)
+
+## 3. Hear the rhythm
+
+![Bars of the same height become bars of mixed heights](media/rhythm.webp)
+
+It measures how long your sentences run, because a page where every sentence is the same length is dull to read.
+
+## 4. Look up every reference
+
+![Four references turn over and show their verdicts](media/references.webp)
+
+Each DOI is opened at Crossref. An entry without one is searched for at Crossref and Semantic Scholar.
+
+## What it will not tell you
+
+![It finds patterns. That is not a score. It never says who wrote it.](media/limits.webp)
+
+People write "vibrant" too. A finding is a phrase worth a second look, not proof of anything about the writer. If your school, journal or employer has rules about using AI,
+those rules still apply to the text after you edit it.
+
+<details>
+<summary>What is real in the film, and what is drawn</summary>
+
+The writing desk is a small page in [`demo/`](demo) and its button runs the real [`scripts/pattern_lint.py`](scripts/pattern_lint.py) on the text you see.
+The film used the saved copy of the Wikipedia list from 18 November 2026. The tree study is invented, the pointer is drawn on top, and the
+bars and the reference cards are drawings of what those checks do.
+
+Try the desk yourself: `node demo/desk.mjs`, then open `http://localhost:8130`.
+
+</details>
+
+## The whole chain
 
 | Stage | Component | What it does |
 | --- | --- | --- |
@@ -25,10 +76,6 @@ This repository merges three components that used to live apart into a single ag
 | 3 | `ai-text-humanizer` | Removes the named AI patterns, the tone and the machine rhythm |
 | 4 | `plagiarism-minimiser-kdbn` | Measures matched wording in your own prose and rewrites it |
 | 5 | proof run | Runs both measurements again over the same body and reports before and after |
-
-<p align="center">
-  <img src="docs/images/chain-diagram.png" alt="The five stage chain: academic editor, live pattern check, humaniser, similarity audit, proof run" width="900">
-</p>
 
 ## Why this exists
 
@@ -181,7 +228,9 @@ MASH-AI-Text-detector-and-Humaniser/
   rules/                       the word banks, the writing rules, the humaniser catalogue
   references/                  the full procedures and the checker routes
   examples/                    a sample source, a plan file and the control sample
-  docs/images/                 the photo card, the social preview and the chain diagram
+  demo/                        the writing desk and the scripts that film it
+  media/                       the film and the moving pictures in this file
+  docs/images/                 the social preview
   .github/                     CI, issue templates, pull request template, code owners
 ```
 
@@ -212,27 +261,16 @@ against the control sample in `examples/`. The control sample is deliberately
 machine flavoured, so the lint has to report findings on it. A lint that returns
 nothing on that file is a broken lint, and CI says so.
 
-## Images
+## Film it again
 
-| | |
-|---|---|
-| ![Social preview card for the project](docs/images/social-preview.png) | The social preview image. Upload it separately under **Settings > General > Social preview**, it is not shown in the README. |
-
-Project images live in `docs/images/`. The HTML sources and the render script live in
-`docs/images/source/`, so you can change the colours or wording and regenerate them:
-
-```bash
-python docs/images/source/render_images.py
-```
-
-The script finds Chrome or Chromium on the machine, renders each source to a PNG,
-and prints a pass or fail line for every image.
+The film is made from [`demo/record.mjs`](demo/record.mjs), which clicks through the desk, and [`demo/scenes.js`](demo/scenes.js), which draws the
+rest. The picture for link previews is `docs/images/social-preview.png`; upload it once under **Settings > General > Social preview**.
 
 ## Keywords
 
 AI writing detection, AI detector, humanise text, humanizer, AI pattern checker,
 Wikipedia signs of AI writing, academic integrity, plagiarism checker, similarity
-check, similarity report, Turnitin, paraphrasing, citation audit, Harvard referencing,
+check, similarity report, paraphrasing, citation audit, Harvard referencing,
 docx, agent skill, Claude Code skill, Codex skill, opencode skill, MIT licence,
 offline, zero dependencies, English academic writing, Word document, batch audit.
 

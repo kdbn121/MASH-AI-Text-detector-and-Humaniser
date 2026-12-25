@@ -204,7 +204,7 @@ scripts are Python 3 with no third party packages. Use `node` and `python`, neve
 | `references/` | The full procedures, the detection mechanics, the format protection rules and the live checker routes |
 | `agents/academic-editor.md` | The academic editor stage of the chain |
 | `examples/` | A sample source, a plan file and the control sample used by the self test |
-| `docs/images/` | The photo card, the social preview and the chain diagram |
+| `docs/images/` | The social preview |
 
 ## Licence
 
