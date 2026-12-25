@@ -1,0 +1,35 @@
+{
+ "title": "What it *looks at*",
+ "sub": "",
+ "signs": [
+  {
+   "title": "Phrases",
+   "lines": [
+    "The ones everybody has seen too often."
+   ],
+   "color": "orange"
+  },
+  {
+   "title": "Rhythm",
+   "lines": [
+    "Sentences all the same length."
+   ],
+   "color": "gold"
+  },
+  {
+   "title": "Hidden marks",
+   "lines": [
+    "Letters you cannot see."
+   ],
+   "color": "green"
+  },
+  {
+   "title": "References",
+   "lines": [
+    "Looked up, one by one."
+   ],
+   "color": "aqua"
+  }
+ ],
+ "foot": "No score. No verdict about who wrote it."
+}

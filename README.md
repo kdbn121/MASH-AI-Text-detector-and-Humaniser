@@ -72,6 +72,8 @@ Try the desk yourself: `node demo/desk.mjs`, then open `http://localhost:8130`.
 
 ## The whole chain
 
+![Edit, find, rewrite, compare, prove](media/signs/chain.jpg)
+
 | Stage | Component | What it does |
 | --- | --- | --- |
 | 1 | `academic-editor` | Argument, structure, figures, references, reviewer response |
@@ -188,6 +190,8 @@ The older names `--exclude-front` and `--no-front-no-refs` still work as aliases
 
 ## What the live check does
 
+![Phrases, rhythm, hidden marks, references](media/signs/scope.jpg)
+
 1. **Fetch.** Pulls the raw wikitext of
    `https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing`, parses the pattern
    sections and the watch word lists, and caches them for 24 hours. If the network is
@@ -286,3 +290,9 @@ MIT. Copyright (c) 2026 MASH.
 - Live pattern source: <https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing>
 - Repository: <https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser>
 - Owner: <https://github.com/kdbn121>
+
+<!-- sign:start -->
+![MASHWOOD CREATIONS, in fire coloured glass over broken blue glass](media/signs/signature.jpg)
+
+The glass film and signs on this page are made with [`mash-tube-glass-effect-promo`](https://github.com/kdbn121/mash-mighty/tree/main/skills/mash-tube-glass-effect-promo).
+<!-- sign:end -->

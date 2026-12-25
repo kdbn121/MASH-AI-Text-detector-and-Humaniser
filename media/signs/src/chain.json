@@ -1,0 +1,42 @@
+{
+ "title": "Five steps, one *check at the end*",
+ "sub": "",
+ "signs": [
+  {
+   "title": "Edit",
+   "lines": [
+    "Argument, structure, references."
+   ],
+   "color": "orange"
+  },
+  {
+   "title": "Find",
+   "lines": [
+    "The live list of AI writing habits."
+   ],
+   "color": "gold"
+  },
+  {
+   "title": "Rewrite",
+   "lines": [
+    "In your own voice."
+   ],
+   "color": "green"
+  },
+  {
+   "title": "Compare",
+   "lines": [
+    "Wording that matches a source."
+   ],
+   "color": "aqua"
+  },
+  {
+   "title": "Prove",
+   "lines": [
+    "Measured before and after."
+   ],
+   "color": "blue"
+  }
+ ],
+ "flow": true
+}
