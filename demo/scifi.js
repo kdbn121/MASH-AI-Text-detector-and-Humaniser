@@ -1,0 +1,9 @@
+// The science fiction film for the MASH text check. The tree study is invented. Credit: MASHWOOD CREATIONS
+window.story = async (S, { hex }) => { const C = { bg: '#0c0620', a: '#bda4ff', hot: '#d6ff3d' }, P = [hex('#8f6bff'), hex('#d6ff3d'), hex('#efe8ff')];
+  return { colors: C, font: '900 PXpx Archivo', fonts: ['900 40px Archivo'], css: `@font-face{font-family:Archivo;src:url(archivo.woff2);font-weight:100 900;font-stretch:62% 125%}#cap{font-family:Archivo;font-weight:900;font-stretch:88%}`,
+    acts: () => [
+      { d: 4.2, shape: S.join(S.fog(P, 9000), S.text([['a vibrant', 190], ['tapestry', 190]], '#8f7fd0', { h: 560, k: .0088, lead: 200, y: .6, depth: .3, dim: .9 }, 25000)), mode: 6, cam: { yaw: .3, spin: -.1, dist: 10 }, cap: ['Words lost in fog.'], capSize: 92, click: [800, 340] },
+      { d: 4.2, shape: S.join(S.text([['vibrant', 330, '#d6ff3d']], '#fff', { h: 460, k: .0088, y: .7, depth: .14, size: 1.1 }, 27000), S.dust(P, 10, .45, 7000)), cam: { yaw: -.24, spin: .1, dist: 9.8 }, lock: [800, 352, 1440, 400], cap: ['Target found.'], capSize: 92, click: [800, 360] },
+      { d: 7, shape: S.dust(P, 11, .7), mode: 3, cam: { pitch: .12, dist: 11, spin: .05 }, panel: { name: 'p', from: 0, count: 165, fps: 25, box: [400, 60, 1130, 636] }, cap: ['You write it again.'], capSize: 84, click: [1010, 300] },
+      { d: 4.4, shape: S.join(S.text([['6 degrees cooler', 150, '#ffffff'], ['at 2 pm', 210, '#d6ff3d']], '#fff', { h: 540, k: .0088, lead: 205, y: .7, depth: .1, size: 1.1 }, 30000), S.dust(P, 11, .3, 4000)), cam: { yaw: -.2, spin: .08, dist: 9.8 }, cap: ['Plain facts shine.'], capSize: 92, click: [800, 350] },
+      { d: 4.2, shape: S.join(S.text([['MASH', 330, '#ffffff'], ['text check', 236, '#bda4ff']], '#fff', { h: 700, k: .0082, lead: 256, y: .4, depth: .16, size: 1.2 }, 30000), S.dust(P, 10, .35, 4000)), cam: { yaw: -.2, spin: .08, dist: 10, push: .15 }, cap: ['MASHWOOD CREATIONS'], capSize: 34 }] }; };

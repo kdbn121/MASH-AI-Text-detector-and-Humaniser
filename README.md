@@ -20,6 +20,24 @@
   <img alt="Skill for AI agents" src="https://img.shields.io/badge/skill-AI%20agent-6ee7b7?style=flat-square">
 </p>
 
+<!-- space:start -->
+## Step inside
+
+https://github.com/user-attachments/assets/bf05a3b7-1e17-4100-82e6-c68bccb07a3b
+
+Turn the sound on. 24 seconds. [Download it in full size](https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/raw/main/media/space.mp4).
+
+| | |
+|---|---|
+| ![The words a vibrant tapestry drift in purple fog](media/space-1.webp) | ![The word vibrant caught inside a target](media/space-2.webp) |
+| **1. Words lost in fog**<br>Some phrases sound fine and say nothing. | **2. Target found**<br>The check marks the phrase and names the habit. |
+| ![The real writing desk floats in space](media/space-3.webp) | ![The words 6 degrees cooler at 2 pm shine](media/space-4.webp) |
+| **3. You write it again**<br>You choose the new words. Then check once more. | **4. Plain facts shine**<br>What is left is what you know. |
+
+The light shapes are drawn. The floating screen is the real one, with real clicks.
+
+<!-- space:end -->
+
 ## Watch it work
 
 https://github.com/user-attachments/assets/5cf4592f-7cf8-407f-a062-d6bd1d9d9bb7
