@@ -1,0 +1,105 @@
+{
+ "title": "MASH|text check",
+ "colors": [
+  "#0a5cff",
+  "#05ffbd"
+ ],
+ "cool": true,
+ "sound": true,
+ "scenes": [
+  {
+   "seconds": 4.6,
+   "world": "structure",
+   "big": "Fog out.\nFacts in.",
+   "style": [
+    "frost",
+    "crystal"
+   ],
+   "color": [
+    null,
+    "fire"
+   ]
+  },
+  {
+   "seconds": 7.8,
+   "world": "ribs",
+   "screen": "check.mp4",
+   "text": "It marks *foggy* words.",
+   "accent": "orange"
+  },
+  {
+   "seconds": 12.6,
+   "world": "ribs",
+   "screen": "rewrite.mp4",
+   "text": "Say it in your *own* words.",
+   "accent": "gold"
+  },
+  {
+   "seconds": 5.6,
+   "world": "metal",
+   "cards": [
+    [
+     "All the same",
+     "Every sentence has the same length."
+    ],
+    [
+     "Mixed",
+     "Short. Then a longer one. Then short."
+    ]
+   ],
+   "cardColor": [
+    "red",
+    "green"
+   ]
+  },
+  {
+   "seconds": 7,
+   "world": "metal",
+   "cards": [
+    [
+     "Verified",
+     "The DOI opens the right paper."
+    ],
+    [
+     "Difference",
+     "Right paper, wrong year."
+    ],
+    [
+     "Mismatch",
+     "The DOI opens another paper."
+    ],
+    [
+     "By hand",
+     "Not found. Look yourself."
+    ]
+   ],
+   "cardColor": [
+    "green",
+    "gold",
+    "red",
+    "aqua"
+   ]
+  },
+  {
+   "seconds": 4.6,
+   "world": "shield",
+   "text": "It finds patterns.\nIt never says\n*who* wrote it.",
+   "accent": "orange"
+  },
+  {
+   "seconds": 5,
+   "world": "metal",
+   "big": "MASH\ntext check",
+   "style": [
+    "chisel",
+    "steel"
+   ],
+   "color": [
+    "red",
+    null
+   ],
+   "text": "Free and open source. MASHWOOD CREATIONS",
+   "small": true
+  }
+ ]
+}

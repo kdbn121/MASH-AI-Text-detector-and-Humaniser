@@ -1,6 +1,6 @@
 <div align="center">
 
-![A highlighter marks a foggy phrase, strikes it out and a plain fact takes its place](media/hero.webp)
+![Fog out. Facts in. Written in frosted and fire coloured glass](media/hero.webp)
 
 # MASH AI Text detector and Humaniser
 
@@ -20,29 +20,14 @@
   <img alt="Skill for AI agents" src="https://img.shields.io/badge/skill-AI%20agent-6ee7b7?style=flat-square">
 </p>
 
-<!-- space:start -->
-## Step inside
-
-https://github.com/user-attachments/assets/bf05a3b7-1e17-4100-82e6-c68bccb07a3b
-
-Turn the sound on. 24 seconds. [Download it in full size](https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/raw/main/media/space.mp4).
-
-| | |
-|---|---|
-| ![The words a vibrant tapestry drift in purple fog](media/space-1.webp) | ![The word vibrant caught inside a target](media/space-2.webp) |
-| **1. Words lost in fog**<br>Some phrases sound fine and say nothing. | **2. Target found**<br>The check marks the phrase and names the habit. |
-| ![The real writing desk floats in space](media/space-3.webp) | ![The words 6 degrees cooler at 2 pm shine](media/space-4.webp) |
-| **3. You write it again**<br>You choose the new words. Then check once more. | **4. Plain facts shine**<br>What is left is what you know. |
-
-The light shapes are drawn. The floating screen is the real one, with real clicks.
-
-<!-- space:end -->
-
+<!-- film:start -->
 ## Watch it work
 
-https://github.com/user-attachments/assets/5cf4592f-7cf8-407f-a062-d6bd1d9d9bb7
+https://github.com/user-attachments/assets/143d69ef-bee3-4d60-8ef9-ea1c5cc3279a
 
-Under a minute, no sound. [Download it in full size](https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/raw/main/media/film.mp4).
+Turn the sound on. 47 seconds. The writing desk is the real one, with real clicks. [Download it in full size](https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/raw/main/media/glass-film.mp4).
+
+<!-- film:end -->
 
 ## 1. Find the habits
 
@@ -57,13 +42,13 @@ read fresh when you run it, plus the rule sets in this repository.
 
 ## 3. Hear the rhythm
 
-![Bars of the same height become bars of mixed heights](media/rhythm.webp)
+![Two glass signs: every sentence the same length, or short ones and long ones mixed](media/rhythm.webp)
 
 It measures how long your sentences run, because a page where every sentence is the same length is dull to read.
 
 ## 4. Look up every reference
 
-![Four references turn over and show their verdicts](media/references.webp)
+![Four glass signs with the verdicts: verified, a difference, a mismatch, and look by hand](media/references.webp)
 
 Each DOI is opened at Crossref. An entry without one is searched for at Crossref and Semantic Scholar.
 
@@ -281,8 +266,8 @@ nothing on that file is a broken lint, and CI says so.
 
 ## Film it again
 
-The film is made from [`demo/record.mjs`](demo/record.mjs), which clicks through the desk, and [`demo/scenes.js`](demo/scenes.js), which draws the
-rest. The picture for link previews is `docs/images/social-preview.png`; upload it once under **Settings > General > Social preview**.
+The film is made from [`demo/record.mjs`](demo/record.mjs), which clicks through the desk. The glass around it is made
+with the skill [`mash-tube-glass-effect-promo`](https://github.com/kdbn121/mash-mighty/tree/main/skills/mash-tube-glass-effect-promo) from [`demo/film.json`](demo/film.json). The picture for link previews is `docs/images/social-preview.png`; upload it once under **Settings > General > Social preview**.
 
 ## Keywords
 
