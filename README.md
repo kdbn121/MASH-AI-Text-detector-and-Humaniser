@@ -23,7 +23,7 @@
 <!-- film:start -->
 ## Watch it work
 
-https://github.com/user-attachments/assets/143d69ef-bee3-4d60-8ef9-ea1c5cc3279a
+https://github.com/user-attachments/assets/67808e98-0f03-4317-a504-da1586f6796d
 
 Turn the sound on. 47 seconds. The writing desk is the real one, with real clicks. [Download it in full size](https://github.com/kdbn121/MASH-AI-Text-detector-and-Humaniser/raw/main/media/glass-film.mp4).
 
