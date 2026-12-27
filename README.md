@@ -115,8 +115,8 @@ Then place the folder where your agent looks for skills:
 | opencode | `~/.config/opencode/skill/MASH-AI-Text-detector-and-Humaniser` |
 | MiniMax Code | `C:\Users\YOU\.minimax\skills\MASH-AI-Text-detector-and-Humaniser` |
 
-Requirements: Node.js 18 or newer for the similarity engine, Python 3.9 or newer for
-the live pattern scripts. Neither needs a third party package.
+**Download first:** [Node.js 18 or newer](https://nodejs.org) for the similarity engine and
+[Python 3.9 or newer](https://www.python.org/downloads/) for the live pattern scripts. Nothing else is needed.
 
 ## Quick start
 
